@@ -1,7 +1,8 @@
 | Rev. | Opis promjene/dodatka                                                                                                                                                                                      | Autori     | Datum      |
 | ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------- | :--------- |
 | 0.1  | Napravljen predložak                                                                                                                                                                                       | Leon Grden | 15.10.2025 |
-| 0.2  | Dodana poglavlja **1. Opis projektnog zadatka**, **2. Analiza zahtjeva** (FR/NFR tablice) i **3. Specifikacija zahtjeva** (tekstualni UC-ovi i sekvencijski tokovi, bez dijagrama). Ažuriran Wiki sadržaj. | Leon Grden | 26.10.2025 |
+| 0.2  | Dodana poglavlja 1. Opis projektnog zadatka**, 2. Analiza zahtjeva (FR/NFR tablice) i 3. Specifikacija zahtjeva (tekstualni UC-ovi i sekvencijski tokovi, bez dijagrama). Ažuriran Wiki sadržaj. | Leon Grden | 26.10.2025 |
+| 0.3  | Dodana poglavlja 4. Opis projektnog zadatka, ažuriran prikaz aktivnosti. | Leon Grden | 10.11.2025 |
 
 > Zašto? Olakšano praćenje ključnim dionicima.
 
