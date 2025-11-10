@@ -59,7 +59,7 @@ Cilj: kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjedn
 **Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, D. Hukić, L. Grden  
 **Teme:**
 
-- napravljena je baza podataka
+- napravljen je draft baze podataka
 
 ### 7. sastanak - 2. studenog 2025.
 
