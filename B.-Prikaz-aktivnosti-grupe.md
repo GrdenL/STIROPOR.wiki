@@ -91,7 +91,7 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | aktivnosti                                   | A. Bilić | L. Čečura | L. Levanić | L. Grgečić | L. Hacek | L. Grden | D. Hukić |
 | -------------------------------------------- | -------- | --------- | ---------- | ---------- | -------- | -------- | -------- |
 | Upravljanje projektom                        | 0        | 1         | 0          | 0          | 0        | 2        | 0        |
-| Opis projektnog zadatka                      | 0        | 1         | 0          | 0          | 0        | 1        | 0        |  
+| Opis projektnog zadatka                      | 0        | 0         | 0          | 0          | 0        | 1        | 0        |  
 | Funkcionalni zahtjevi                        | 0        | 1         | 0          | 0          | 0        | 3        | 1        |
 | Dijagram obrazaca                            | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
 | Sekvencijski dijagrami                       | 0        | 2         | 0          | 0          | 0        | 1        | 0        |
