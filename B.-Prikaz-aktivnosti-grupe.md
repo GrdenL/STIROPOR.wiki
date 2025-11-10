@@ -92,11 +92,11 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | -------------------------------------------- | -------- | --------- | ---------- | ---------- | -------- | -------- | -------- |
 | Upravljanje projektom                        | 0        | 1         | 0          | 0          | 0        | 2        | 0        |
 | Opis projektnog zadatka                      | 0        | 0         | 0          | 0          | 0        | 1        | 0        |  
-| Funkcionalni zahtjevi                        | 0        | 1         | 0          | 0          | 0        | 3        | 1        |
+| Funkcionalni zahtjevi                        | 0        | 1         | 0          | 0          | 0        | 2        | 1        |
 | Dijagram obrazaca                            | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
 | Sekvencijski dijagrami                       | 0        | 2         | 0          | 0          | 0        | 1        | 0        |
 | Opis ostalih zahtjeva                        | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
-| Opis projekta                                | 0        | 0         | 0          | 0          | 0        | 3        | 0        |
+| Opis projekta                                | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
 | Arhitektura i dizajn sustava                 | 0        | 1         | 0          | 0          | 0        | 1        | 0        |
 | Opis baze podataka                           | 0        | 0         | 0          | 0          | 0        | 1        | 1        |
 | Dijagram razreda                             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
