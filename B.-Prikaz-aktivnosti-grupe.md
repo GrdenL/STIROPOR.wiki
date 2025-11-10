@@ -90,14 +90,14 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 
 | aktivnosti                                   | A. Bilić | L. Čečura | L. Levanić | L. Grgečić | L. Hacek | L. Grden | D. Hukić |
 | -------------------------------------------- | -------- | --------- | ---------- | ---------- | -------- | -------- | -------- |
-| Upravljanje projektom                        | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
-| Opis projektnog zadatka                      | 0        | 0         | 0          | 0          | 0        | 1        | 0        |  
-| Funkcionalni zahtjevi                        | 0        | 0         | 0          | 0          | 0        | 3        | 1        |
+| Upravljanje projektom                        | 0        | 1         | 0          | 0          | 0        | 2        | 0        |
+| Opis projektnog zadatka                      | 0        | 1         | 0          | 0          | 0        | 1        | 0        |  
+| Funkcionalni zahtjevi                        | 0        | 1         | 0          | 0          | 0        | 3        | 1        |
 | Dijagram obrazaca                            | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
-| Sekvencijski dijagrami                       | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
+| Sekvencijski dijagrami                       | 0        | 2         | 0          | 0          | 0        | 1        | 0        |
 | Opis ostalih zahtjeva                        | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
 | Opis projekta                                | 0        | 0         | 0          | 0          | 0        | 3        | 0        |
-| Arhitektura i dizajn sustava                 | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
+| Arhitektura i dizajn sustava                 | 0        | 1         | 0          | 0          | 0        | 1        | 0        |
 | Opis baze podataka                           | 0        | 0         | 0          | 0          | 0        | 2        | 1        |
 | Dijagram razreda                             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
 | Dijagram stanja                              | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
@@ -111,8 +111,8 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Dnevnik sastajanja                           | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
 | Zaključak i budući rad                       | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
 | Popis literature                             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
-| Izrada aplikacije                            | 0        | 0         | 0          | 0          | 0        | 3        | 0        |
-| Izrada baze podataka                         | 0        | 0         | 0          | 0          | 0        | 0        | 7        |
+| Izrada aplikacije                            | 0        | 10        | 0          | 0          | 0        | 3        | 0        |
+| Izrada baze podataka                         | 0        | 1         | 0          | 0          | 0        | 0        | 7        |
 | Spajanje s bazom podataka                    | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
 | Deploy baze podataka                         | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
 | Dokumentiranje plana projekta i uključenosti | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
