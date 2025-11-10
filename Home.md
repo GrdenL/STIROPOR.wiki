@@ -14,14 +14,17 @@ STIROPOR
 
 **Članovi tima:**
 - **Luka Hacek** – *voditelj tima*
-- Luka Levanić
-- Luka Grgečić
-- Luka Čečura
-- Andrija Bilić
-- Daniel Hukić
-- Leon Grden
+- Luka Levanić - Backend
+- Luka Grgečić - Fullstack
+- Luka Čečura - Backend
+- Andrija Bilić - Frontend
+- Daniel Hukić - Database
+- Leon Grden - DevOps&Documenatation
 
 ---
 
 ## Poveznica na GitHub projekta
 https://github.com/lhacek-progi/STIROPOR.git
+
+## Poveznica na stranicu 
+https://ststiroporwebpl.z36.web.core.windows.net/
