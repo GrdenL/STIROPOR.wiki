@@ -13,7 +13,7 @@ Cilj: kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjedn
 - **Database design**: D. Hukić
 - **DevOps & Documentation**: L. Grden
 
-### 1. sastanak — 7. listopada 2025.
+### 1. sastanak - 7. listopada 2025.
 
 **Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
 **Teme:**
@@ -22,7 +22,7 @@ Cilj: kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjedn
 - Uspostavljena Discord grupa svih članova
 - Izrađen GitHub repozitorij; dodani članovi tima, profesori, asistent i demonstrator
 
-### 2. sastanak — 14. listopada 2025.
+### 2. sastanak - 14. listopada 2025.
 
 **Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
 **Teme:**
@@ -30,7 +30,7 @@ Cilj: kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjedn
 - Odabir tehnologija za frontend, backend, deployment i bazu podataka
 - Jasnija podjela uloga
 
-### 3. sastanak — 18. listopada 2025.
+### 3. sastanak - 18. listopada 2025.
 
 **Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
 **Teme:**
@@ -38,7 +38,7 @@ Cilj: kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjedn
 - Definiranje funkcionalnih i nefunkcionalnih zahtjeva
 - Rasprava o detaljima projekta
 
-### 4. sastanak — 21. listopada 2025.
+### 4. sastanak - 21. listopada 2025.
 
 **Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, D. Hukić, L. Grden  
 **Teme:**
@@ -46,7 +46,7 @@ Cilj: kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjedn
 - Prezentiranje funkcionalnih i nefunkcionalnih zahtjeva asistentu
 - Konzultacije s asistentom i demonstratorom
 
-### 5. sastanak — 28. listopada 2025.
+### 5. sastanak - 28. listopada 2025.
 
 **Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
 **Teme:**
@@ -54,14 +54,14 @@ Cilj: kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjedn
 - istaknuti su poslovi koje je potrebno napraviti
 - jasnija raspodjela poslova, tko i s kim (što će napraviti frontend tim, što backend tim i što fullstack i devops)
 
-### 6. sastanak — 1. studenog 2025.
+### 6. sastanak - 1. studenog 2025.
 
 **Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, D. Hukić, L. Grden  
 **Teme:**
 
 - napravljena je baza podataka
 
-### 7. sastanak — 2. studenog 2025.
+### 7. sastanak - 2. studenog 2025.
 
 **Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, L. Grden  
 **Teme:**
@@ -112,9 +112,9 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Dnevnik sastajanja                           | 0        | 0         | 0          | 0          | 0        | 1        |
 | Zaključak i budući rad                       | 0        | 0         | 0          | 0          | 0        | 0        |
 | Popis literature                             | 0        | 0         | 0          | 0          | 0        | 0        |
-| izrada aplikacije                            | 0        | 0         | 0          | 0          | 0        | 3        |
-| izrada baze podataka                         | 0        | 0         | 0          | 0          | 0        | 0        |
-| spajanje s bazom podataka                    | 0        | 0         | 0          | 0          | 0        | 1        |
-| deploy baze podataka                         | 0        | 0         | 0          | 0          | 0        | 1        |
-| dokumentiranje plana projekta i uključenosti | 0        | 0         | 0          | 0          | 0        | 2        |
-| dokumentacija specifikacije obrazaca uporabe | 0        | 0         | 0          | 0          | 0        | 3        |
+| Izrada aplikacije                            | 0        | 0         | 0          | 0          | 0        | 3        |
+| Izrada baze podataka                         | 0        | 0         | 0          | 0          | 0        | 0        |
+| Spajanje s bazom podataka                    | 0        | 0         | 0          | 0          | 0        | 1        |
+| Deploy baze podataka                         | 0        | 0         | 0          | 0          | 0        | 1        |
+| Dokumentiranje plana projekta i uključenosti | 0        | 0         | 0          | 0          | 0        | 2        |
+| Dokumentacija specifikacije obrazaca uporabe | 0        | 0         | 0          | 0          | 0        | 3        |
