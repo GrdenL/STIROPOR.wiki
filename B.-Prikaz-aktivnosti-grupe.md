@@ -88,33 +88,32 @@ Cilj: kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjedn
 
 Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnosti. Vrijednosti su izražene u u satima i svatko ih zapisuje za sebe.
 
-| aktivnosti                                   | A. Bilić | L. Čečura | L. Levanić | L. Grgečić | L. Hacek | L. Grden |
-| -------------------------------------------- | -------- | --------- | ---------- | ---------- | -------- | -------- |
-| Upravljanje projektom                        | 0        | 0         | 0          | 0          | 0        | 2        |
-| Opis projektnog zadatka                      | 0        | 0         | 0          | 0          | 0        | 1        |
-| Funkcionalni zahtjevi                        | 0        | 0         | 0          | 0          | 0        | 3        |
-| Dijagram obrazaca                            | 0        | 0         | 0          | 0          | 0        | 2        |
-| Sekvencijski dijagrami                       | 0        | 0         | 0          | 0          | 0        | 1        |
-| Opis ostalih zahtjeva                        | 0        | 0         | 0          | 0          | 0        | 2        |
-| Opis projekta                                | 0        | 0         | 0          | 0          | 0        | 3        |
-| Arhitektura i dizajn sustava                 | 0        | 0         | 0          | 0          | 0        | 1        |
-| Baza podataka                                | 0        | 0         | 0          | 0          | 0        | 1        |
-| opis baze podataka                           | 0        | 0         | 0          | 0          | 0        | 2        |
-| Dijagram razreda                             | 0        | 0         | 0          | 0          | 0        | 0        |
-| Dijagram stanja                              | 0        | 0         | 0          | 0          | 0        | 0        |
-| Dijagram aktivnosti                          | 0        | 0         | 0          | 0          | 0        | 0        |
-| Dijagram komponenti                          | 0        | 0         | 0          | 0          | 0        | 0        |
-| Azure deployment frontenda                   | 0        | 0         | 0          | 0          | 0        | 7        |
-| Azure deployment backenda                    | 0        | 0         | 0          | 0          | 0        | 6        |
-| Ispitivanje programskog rješenja             | 0        | 0         | 0          | 0          | 0        | 0        |
-| Dijagram razmještaja                         | 0        | 0         | 0          | 0          | 0        | 0        |
-| Upute za puštanje u pogon                    | 0        | 0         | 0          | 0          | 0        | 0        |
-| Dnevnik sastajanja                           | 0        | 0         | 0          | 0          | 0        | 1        |
-| Zaključak i budući rad                       | 0        | 0         | 0          | 0          | 0        | 0        |
-| Popis literature                             | 0        | 0         | 0          | 0          | 0        | 0        |
-| Izrada aplikacije                            | 0        | 0         | 0          | 0          | 0        | 3        |
-| Izrada baze podataka                         | 0        | 0         | 0          | 0          | 0        | 0        |
-| Spajanje s bazom podataka                    | 0        | 0         | 0          | 0          | 0        | 1        |
-| Deploy baze podataka                         | 0        | 0         | 0          | 0          | 0        | 1        |
-| Dokumentiranje plana projekta i uključenosti | 0        | 0         | 0          | 0          | 0        | 2        |
-| Dokumentacija specifikacije obrazaca uporabe | 0        | 0         | 0          | 0          | 0        | 3        |
+| aktivnosti                                   | A. Bilić | L. Čečura | L. Levanić | L. Grgečić | L. Hacek | L. Grden | D. Hukić |
+| -------------------------------------------- | -------- | --------- | ---------- | ---------- | -------- | -------- | -------- |
+| Upravljanje projektom                        | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
+| Opis projektnog zadatka                      | 0        | 0         | 0          | 0          | 0        | 1        | 0        |  
+| Funkcionalni zahtjevi                        | 0        | 0         | 0          | 0          | 0        | 3        | 1        |
+| Dijagram obrazaca                            | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
+| Sekvencijski dijagrami                       | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
+| Opis ostalih zahtjeva                        | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
+| Opis projekta                                | 0        | 0         | 0          | 0          | 0        | 3        | 0        |
+| Arhitektura i dizajn sustava                 | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
+| Opis baze podataka                           | 0        | 0         | 0          | 0          | 0        | 2        | 1        |
+| Dijagram razreda                             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+| Dijagram stanja                              | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+| Dijagram aktivnosti                          | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+| Dijagram komponenti                          | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+| Azure deployment frontenda                   | 0        | 0         | 0          | 0          | 0        | 7        | 0        |
+| Azure deployment backenda                    | 0        | 0         | 0          | 0          | 0        | 6        | 0        |
+| Ispitivanje programskog rješenja             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+| Dijagram razmještaja                         | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+| Upute za puštanje u pogon                    | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+| Dnevnik sastajanja                           | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
+| Zaključak i budući rad                       | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+| Popis literature                             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+| Izrada aplikacije                            | 0        | 0         | 0          | 0          | 0        | 3        | 0        |
+| Izrada baze podataka                         | 0        | 0         | 0          | 0          | 0        | 0        | 7        |
+| Spajanje s bazom podataka                    | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
+| Deploy baze podataka                         | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
+| Dokumentiranje plana projekta i uključenosti | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
+| Dokumentacija specifikacije obrazaca uporabe | 0        | 0         | 0          | 0          | 0        | 3        | 0        |
