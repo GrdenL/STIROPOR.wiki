@@ -4,6 +4,15 @@ _**Kontinuirano osvježavanje**_
 
 Cilj: kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjednih sastanaka.
 
+### **Napomena:**
+
+- **Cijeli tim**: L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden
+- **Frontend podtim**: A. Bilić, L. Hacek
+- **Backend podtim**: L. Čečura, L. Levanić
+- **Fullstack**: L. Grgečić
+- **Database design**: D. Hukić
+- **DevOps & Documentation**: L. Grden
+
 ### 1. sastanak — 7. listopada 2025.
 
 **Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
@@ -36,3 +45,76 @@ Cilj: kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjedn
 
 - Prezentiranje funkcionalnih i nefunkcionalnih zahtjeva asistentu
 - Konzultacije s asistentom i demonstratorom
+
+### 5. sastanak — 28. listopada 2025.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
+**Teme:**
+
+- istaknuti su poslovi koje je potrebno napraviti
+- jasnija raspodjela poslova, tko i s kim (što će napraviti frontend tim, što backend tim i što fullstack i devops)
+
+### 6. sastanak — 1. studenog 2025.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, D. Hukić, L. Grden  
+**Teme:**
+
+- napravljena je baza podataka
+
+### 7. sastanak — 2. studenog 2025.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, L. Grden  
+**Teme:**
+
+- revidirani su sekvencijski dijagrami i dijagrami obrazaca uporabe
+
+### 8. sastanak - 7. studenog 2025.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
+**Teme:**
+
+- svaki tim prezentirao što su napravili
+- backend i frontend u funkcionalnom stanju za deployment
+
+### 10. sastanak - 10. studenog 2025.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
+**Teme:**
+
+- priprema za prezentiranje
+- google oauth2 pregled
+
+# **Tablica aktivnosti**
+
+Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnosti. Vrijednosti su izražene u u satima i svatko ih zapisuje za sebe.
+
+| aktivnosti                                   | A. Bilić | L. Čečura | L. Levanić | L. Grgečić | L. Hacek | L. Grden |
+| -------------------------------------------- | -------- | --------- | ---------- | ---------- | -------- | -------- |
+| Upravljanje projektom                        | 0        | 0         | 0          | 0          | 0        | 2        |
+| Opis projektnog zadatka                      | 0        | 0         | 0          | 0          | 0        | 1        |
+| Funkcionalni zahtjevi                        | 0        | 0         | 0          | 0          | 0        | 3        |
+| Dijagram obrazaca                            | 0        | 0         | 0          | 0          | 0        | 2        |
+| Sekvencijski dijagrami                       | 0        | 0         | 0          | 0          | 0        | 1        |
+| Opis ostalih zahtjeva                        | 0        | 0         | 0          | 0          | 0        | 2        |
+| Opis projekta                                | 0        | 0         | 0          | 0          | 0        | 3        |
+| Arhitektura i dizajn sustava                 | 0        | 0         | 0          | 0          | 0        | 1        |
+| Baza podataka                                | 0        | 0         | 0          | 0          | 0        | 1        |
+| opis baze podataka                           | 0        | 0         | 0          | 0          | 0        | 2        |
+| Dijagram razreda                             | 0        | 0         | 0          | 0          | 0        | 0        |
+| Dijagram stanja                              | 0        | 0         | 0          | 0          | 0        | 0        |
+| Dijagram aktivnosti                          | 0        | 0         | 0          | 0          | 0        | 0        |
+| Dijagram komponenti                          | 0        | 0         | 0          | 0          | 0        | 0        |
+| Azure deployment frontenda                   | 0        | 0         | 0          | 0          | 0        | 7        |
+| Azure deployment backenda                    | 0        | 0         | 0          | 0          | 0        | 6        |
+| Ispitivanje programskog rješenja             | 0        | 0         | 0          | 0          | 0        | 0        |
+| Dijagram razmještaja                         | 0        | 0         | 0          | 0          | 0        | 0        |
+| Upute za puštanje u pogon                    | 0        | 0         | 0          | 0          | 0        | 0        |
+| Dnevnik sastajanja                           | 0        | 0         | 0          | 0          | 0        | 1        |
+| Zaključak i budući rad                       | 0        | 0         | 0          | 0          | 0        | 0        |
+| Popis literature                             | 0        | 0         | 0          | 0          | 0        | 0        |
+| izrada aplikacije                            | 0        | 0         | 0          | 0          | 0        | 3        |
+| izrada baze podataka                         | 0        | 0         | 0          | 0          | 0        | 0        |
+| spajanje s bazom podataka                    | 0        | 0         | 0          | 0          | 0        | 1        |
+| deploy baze podataka                         | 0        | 0         | 0          | 0          | 0        | 1        |
+| dokumentiranje plana projekta i uključenosti | 0        | 0         | 0          | 0          | 0        | 2        |
+| dokumentacija specifikacije obrazaca uporabe | 0        | 0         | 0          | 0          | 0        | 3        |
