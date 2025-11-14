@@ -152,6 +152,10 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 
 
 
+
+
+
+
 # Ključni izazovi i rješenja
 
 ### 1. Postavljanje arhitekture i podjela odgovornosti
