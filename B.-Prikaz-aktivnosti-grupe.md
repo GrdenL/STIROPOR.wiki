@@ -91,7 +91,7 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | aktivnosti                                   | A. Bilić | L. Čečura | L. Levanić | L. Grgečić | L. Hacek | L. Grden | D. Hukić |
 | -------------------------------------------- | -------- | --------- | ---------- | ---------- | -------- | -------- | -------- |
 | Upravljanje projektom                        | 0        | 0.5       | 0.5        | 0          | 0        | 1        | 0        |
-| Opis projektnog zadatka                      | 0        | 0         | 0          | 0          | 0        | 1        | 0        |  
+| Opis projektnog zadatka                      | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
 | Funkcionalni zahtjevi                        | 0        | 1         | 0.5        | 0          | 0        | 2        | 1        |
 | Dijagram obrazaca                            | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
 | Sekvencijski dijagrami                       | 0        | 2         | 0          | 0          | 0        | 1        | 0        |
@@ -117,3 +117,33 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Deploy baze podataka                         | 0        | 0         | 0          | 0          | 0        | 0.5      | 0        |
 | Dokumentiranje plana projekta i uključenosti | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
 | Dokumentacija specifikacije obrazaca uporabe | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+
+# Plan rada
+
+| Zadatak                                                            | Rok / Datum izvedbe | Zaduženi                           | Status    |
+| ------------------------------------------------------------------ | ------------------- | ---------------------------------- | --------- |
+| Odabir teme projekta                                               | 10.10.2025.         | Cijeli tim                         | Odrađeno  |
+| Odabir tehnologija (React, Spring Boot, PostgreSQL, Azure)         | 14.10.2025.         | Cijeli tim                         | Odrađeno  |
+| Definiranje funkcionalnih i nefunkcionalnih zahtjeva               | 18.10.2025.         | Cijeli tim                         | Odrađeno  |
+| Izrada dijagrama obrazaca uporabe                                  | 21.10.2025.         | D. Hukić, L. Grden, Luka Hacek     | Odrađeno  |
+| Izrada sekvencijskih dijagrama                                     | 02.11.2025.         | L. Čečura, L. Hacek                | Odrađeno  |
+| Izrada početnog ER modela baze                                     | 01.11.2025.         | D. Hukić, L. Čečura                | Odrađeno  |
+| Revizija UC i sekvencijskih dijagrama                              | 02.11.2025.         | Cijeli tim                         | Odrađeno  |
+| Dizajn početnog korisničkog sučelja                                | 01.11.2025.         | Frontend podtim                    | Odrađeno  |
+| Frontend deployment na Azure (CI/CD)                               | 07.11.2025.         | L. Grden                           | Odrađeno  |
+| Backend deployment na Azure App Service                            | 08.11.2025.         | L. Grden                           | Odrađeno  |
+| Stabilizacija i ispravci deploya (front+back)                      | 09.11.2025.         | L. Grden                           | Odrađeno  |
+| Spajanje backend sustava s PostgreSQL bazom                        | 09.11.2025.         | Backend podtim, D. Hukić, L. Grden | Odrađeno  |
+| Implementacija Google OAuth2 prijave                               | 10.11.2025.         | Backend podtim + Fullstack         | Odrađeno  |
+| Predaja projekta za 1. ciklus                                      | 14.11.2025.         | Cijeli tim                         | Odrađeno  |
+| Izrada kataloga igara                                              | 19.12.2025.         | D. Hukić                           | Planirano |
+| Implementacija registracije e-mail + lozinka                       | 19.12.2025.         | Backend podtim                     | Planirano |
+| Blob Storage za medije                                             | 19.12.2025.         | L. Grden                           | Planirano |
+| CRUD oglasa (listinzi, slike, validacije)                          | 19.01.2025.         | Backend + Frontend podtim          | Planirano |
+| Implementacija karte i pinova oglasa (geolokacija, API pozivi)     | 14.01.2026.         | Backend podtim                     | Planirano |
+| Sustav ponuda za zamjenu (ponudi/prihvati/odbij/uredi)             | 14.01.2026.         | Backend podtim                     | Planirano |
+| Wishlist i obavijesti (badge + email)                              | 14.01.2026.         | Backend + Frontend                 | Planirano |
+| Testiranje alfa verzije                                            | 16.01.2026.         | Cijeli tim                         | Planirano |
+| Administracija i moderiranje (brisanje, skrivanje oglasa, prijave) | 20.01.2026.         | Backend podtim                     | Planirano |
+| Testiranje finalne verzije                                         | 20.01.2026.         | Cijeli tim                         | Planirano |
+| Predaja projekta za 2. ciklus                                      | **21.01.2026.**     | Cijeli tim                         | Planirano |
