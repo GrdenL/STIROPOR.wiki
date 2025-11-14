@@ -147,3 +147,81 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Administracija i moderiranje (brisanje, skrivanje oglasa, prijave) | 20.01.2026.         | Backend podtim                     | Planirano |
 | Testiranje finalne verzije                                         | 20.01.2026.         | Cijeli tim                         | Planirano |
 | Predaja projekta za 2. ciklus                                      | **21.01.2026.**     | Cijeli tim                         | Planirano |
+
+
+
+
+
+# Ključni izazovi i rješenja
+
+### 1. Postavljanje arhitekture i podjela odgovornosti
+
+**Izazov:**  
+Na početku projekta trebalo je uskladiti očekivanja kolegija (višeslojna arhitektura, odvojeni podsustavi) s tehnologijama koje je tim želio koristiti (React SPA + Spring Boot + PostgreSQL + Azure).
+
+**Rješenje:**  
+Dogovorena je arhitektura klijent–poslužitelj s višeslojnim backendom (controller-service-repository-model–security) i zasebnim SPA frontendom. U dokumentaciji je jasno razdvojeno: stil arhitekture, organizacija sustava i organizacija aplikacije.
+
+---
+
+### 2. Deploy frontenda i backenda na Azure
+
+**Izazov:**  
+Prvi pokušaji deploya frontenda i backenda na Azure (App Service + Static Web/Storage) često su padali: problemi s buildom, krivim `VITE_API_URL`, razni secreti i parametri, CORS postavkama, publish profileom koji se ne može dohvatiti i ima "redacted" polja, SSL-om i razdvojenim domenama za frontend i backend.
+Samo su neke regije dostupne za subskripciju dobivenu od Github Student Developer Packa, pa se ne mogu koristiti bilo koji resursi na Azureu nego oni koji podržavaju te regije. 
+
+**Rješenje:**  
+Postupno je složen CI/CD (GitHub Actions) za frontend i backend, uvedene su zasebne konfiguracije za lokalno i produkcijsko okruženje, te centralizirana CORS i sigurnosna konfiguracija u Spring Security/WebConfigu. Uvedeno je logiranje i provjera varijabli okruženja prije svakog deploya te je cijeli deployment bio proveden kroz CLI, a ne kroz grafičko sučelje što je olakšalo proces.
+
+**Zaključak:**  
+Deployment treba tretirati kao prvu-klasu zadatak, ne “na kraju projekta”. Raniji deploy (7.–9. studenog) omogućio je da se problemi s konfiguracijom uhvate puno prije službenog roka predaje.
+
+---
+
+### 3. Autentikacija (Google OAuth2 + lokalni accounti)
+
+**Izazov:**  
+Integracija Google OAuth2 prijave u Spring Security, generiranje i prosljeđivanje JWT-a kroz kolačiće te usklađivanje s React frontendom (redirect, dohvat korisnika, CORS) pokazali su se složenijim od očekivanog. Paralelno se razvijala i lokalna registracija (email + lozinka), ali nije stigla do kraja za vrijeme prve predaje.
+
+**Rješenje:**  
+Fokus je stavljen na stabilnu i sigurnu integraciju Google OAuth2 (success handler + JWT + filter). Lokalna registracija je implementirana djelomično i jasno označena u dokumentaciji i uputama kao “trenutno ne podržana u produkciji”.
+
+**Zaključak:**  
+Bolje je imati **jedan potpuno dovršen i testiran** način prijave, nego dva poludovršena.
+
+---
+
+### 4. Model baze podataka i usklađivanje s backendom
+
+**Izazov:**  
+ER dijagram je relativno brzo nacrtan, ali ga je trebalo uskladiti s realnim entitetima u Spring Data JPA (nastali su problemi s unique usernameom kada se profil radio s mailovima koji imaju isto "ime"). Dodatni izazov je bio deploy baze na Render i spajanje iz Azure backenda.
+
+
+**Zaključak:**  
+Bazu nije dovoljno “samo” nacrtati – treba je paralelno usklađivati s kodom. Dobra praksa je držati ER dijagram i JPA modele uvijek u istom stanju.
+
+---
+
+### 5. Organizacija dokumentacije i usklađivanje s predloškom
+
+**Izazov:**  
+Službeni predložak kolegija (SRS, arhitektura, use-case opisi) je opsežan i bilo je lako izgubiti se: razlikovati poveznice između FR/NFR, UC-ova, sekvencijskih dijagrama, arhitekture, baze i plana rada.
+
+Nastali su problemi zato što je kasnije trebalo dodavati nove UC-ove i funkcijske zahtjeve pa je trebalo mijenjati dokumentaciju i dijagrame zato što nije bilo jasno iskomunicirano prvi put.
+
+**Rješenje:**  
+Dokumentacija je podijeljena:  
+- 2. poglavlje - FR/NFR i aktori,  
+- 3. poglavlje - UC tablica + tekstualni UC + sekvencijski dijagrami,  
+- 4. poglavlje - arhitektura, organizacija sustava i aplikacije,  
+- dodatno - dnevnik sastanaka, plan rada, aktivnosti članova.  
+Sve promjene su praćene kroz revizije (0.1–0.4) na wiki repozitoriju.
+
+**Zaključak:**  
+Vrijedi ulagati vrijeme u dobru strukturu dokumentacije od početka. Kad se struktura jednom “složi”, kasnije je puno lakše nadograđivati nova poglavlja i usklađivati ih s kodom te se nije potrebno vraćati i raditi isti posao više puta.
+
+---
+
+
+
+
