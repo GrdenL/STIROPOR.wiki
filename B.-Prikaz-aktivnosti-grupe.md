@@ -92,7 +92,7 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | -------------------------------------------- | -------- | --------- | ---------- | ---------- | -------- | -------- | -------- |
 | Upravljanje projektom                        | 0        | 0.5       | 0.5        | 0          | 0        | 1        | 0        |
 | Opis projektnog zadatka                      | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
-| Funkcionalni zahtjevi                        | 0        | 1         | 0.5        | 0          | 0        | 2        | 1        |
+| Funkcionalni zahtjevi                        | 0.5      | 1         | 0.5        | 0          | 0        | 2        | 1        |
 | Dijagram obrazaca                            | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
 | Sekvencijski dijagrami                       | 0        | 2         | 0          | 0          | 0        | 1        | 0        |
 | Opis ostalih zahtjeva                        | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
@@ -111,7 +111,7 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Dnevnik sastajanja                           | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
 | Zaključak i budući rad                       | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
 | Popis literature                             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
-| Izrada aplikacije                            | 0        | 4.5       | 5          | 0          | 0        | 3        | 0        |
+| Izrada aplikacije                            | 7        | 4.5       | 5          | 0          | 0        | 3        | 0        |
 | Izrada baze podataka                         | 0        | 0.5       | 0.5        | 0          | 0        | 0        | 7        |
 | Spajanje s bazom podataka                    | 0        | 0         | 2          | 0          | 0        | 0.5      | 0        |
 | Deploy baze podataka                         | 0        | 0         | 0          | 0          | 0        | 0.5      | 0        |
