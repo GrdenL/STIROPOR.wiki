@@ -160,7 +160,7 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 Na početku projekta trebalo je uskladiti očekivanja kolegija (višeslojna arhitektura, odvojeni podsustavi) s tehnologijama koje je tim želio koristiti (React SPA + Spring Boot + PostgreSQL + Azure).
 
 **Rješenje:**  
-Dogovorena je arhitektura klijent–poslužitelj s višeslojnim backendom (controller-service-repository-model–security) i zasebnim SPA frontendom. U dokumentaciji je jasno razdvojeno: stil arhitekture, organizacija sustava i organizacija aplikacije.
+Dogovorena je arhitektura klijent-poslužitelj s višeslojnim backendom (controller-service-repository-security) i zasebnim SPA frontendom. U dokumentaciji je jasno razdvojeno: stil arhitekture, organizacija sustava i organizacija aplikacije.
 
 ---
 
@@ -174,7 +174,7 @@ Samo su neke regije dostupne za subskripciju dobivenu od Github Student Develope
 Postupno je složen CI/CD (GitHub Actions) za frontend i backend, uvedene su zasebne konfiguracije za lokalno i produkcijsko okruženje, te centralizirana CORS i sigurnosna konfiguracija u Spring Security/WebConfigu. Uvedeno je logiranje i provjera varijabli okruženja prije svakog deploya te je cijeli deployment bio proveden kroz CLI, a ne kroz grafičko sučelje što je olakšalo proces.
 
 **Zaključak:**  
-Deployment treba tretirati kao prvu-klasu zadatak, ne “na kraju projekta”. Raniji deploy (7.–9. studenog) omogućio je da se problemi s konfiguracijom uhvate puno prije službenog roka predaje.
+Deployment treba tretirati kao prvu-klasu zadatak, ne “na kraju projekta”. Raniji deploy (7.-9. studenog) omogućio je da se problemi s konfiguracijom uhvate puno prije službenog roka predaje.
 
 ---
 
@@ -198,7 +198,7 @@ ER dijagram je relativno brzo nacrtan, ali ga je trebalo uskladiti s realnim ent
 
 
 **Zaključak:**  
-Bazu nije dovoljno “samo” nacrtati – treba je paralelno usklađivati s kodom. Dobra praksa je držati ER dijagram i JPA modele uvijek u istom stanju.
+Bazu nije dovoljno “samo” nacrtati - treba je paralelno usklađivati s kodom. Dobra praksa je držati ER dijagram i JPA modele uvijek u istom stanju.
 
 ---
 
