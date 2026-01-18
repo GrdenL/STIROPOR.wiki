@@ -4,6 +4,7 @@
 | 0.2  | Dodana poglavlja 1. Opis projektnog zadatka, 2. Analiza zahtjeva (FR/NFR tablice) i 3. Specifikacija zahtjeva (tekstualni UC-ovi i sekvencijski tokovi, bez dijagrama). Ažuriran Wiki sadržaj.                                                                                                            | Leon Grden | 26.10.2025 |
 | 0.3  | Dodana poglavlja 4. Opis projektnog zadatka, ažuriran prikaz aktivnosti.                                                                                                                                                                                                                                  | Leon Grden | 10.11.2025 |
 | 0.4  | Uređeno poglavlje 3 (Specifikacija zahtjeva): dodani F-16/F-17, ažurirane UC tablice, dodani i prošireni opisi svih UC-ova. Uređeno poglavlje 4 (Arhitektura): dopunjen opis arhitekture, organizacija sustava i aplikacije, dodani UML dijagrami razreda. Usklađena dokumentacija s predloškom kolegija. | Leon Grden | 14.11.2025 |
+| 0.5  | Dodana poglavlja 7. Korištene tehnologije i alati, 8. Upute te 9. Napredak projekta.                                                                                                                                                                                                                      | Leon Grden | 18.01.2026 |
 
 > Zašto? Olakšano praćenje ključnim dionicima.
 
