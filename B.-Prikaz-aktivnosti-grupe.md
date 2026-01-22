@@ -136,14 +136,14 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Spajanje backend sustava s PostgreSQL bazom                        | 09.11.2025.         | Backend podtim, D. Hukić, L. Grden | Odrađeno  |
 | Implementacija Google OAuth2 prijave                               | 10.11.2025.         | Backend podtim + Fullstack         | Odrađeno  |
 | Predaja projekta za 1. ciklus                                      | 14.11.2025.         | Cijeli tim                         | Odrađeno  |
-| Izrada kataloga igara                                              | 19.12.2025.         | D. Hukić                           | Planirano |
-| Implementacija registracije e-mail + lozinka                       | 19.12.2025.         | Backend podtim                     | Planirano |
-| Blob Storage za medije                                             | 19.12.2025.         | L. Grden                           | Planirano |
-| CRUD oglasa (listinzi, slike, validacije)                          | 19.01.2025.         | Backend + Frontend podtim          | Planirano |
-| Implementacija karte i pinova oglasa (geolokacija, API pozivi)     | 14.01.2026.         | Backend podtim                     | Planirano |
-| Sustav ponuda za zamjenu (ponudi/prihvati/odbij/uredi)             | 14.01.2026.         | Backend podtim                     | Planirano |
-| Wishlist i obavijesti (badge + email)                              | 14.01.2026.         | Backend + Frontend                 | Planirano |
-| Testiranje alfa verzije                                            | 16.01.2026.         | Cijeli tim                         | Planirano |
+| Izrada kataloga igara                                              | 19.12.2025.         | D. Hukić                           | Odrađeno  |
+| Implementacija registracije e-mail + lozinka                       | 19.12.2025.         | Backend podtim                     | Odrađeno  |
+| Blob Storage za medije                                             | 19.12.2025.         | L. Grden                           | Odrađeno  |
+| CRUD oglasa (listinzi, slike, validacije)                          | 19.01.2025.         | Backend + Frontend podtim          | Odrađeno  |
+| Implementacija karte i pinova oglasa (geolokacija, API pozivi)     | 14.01.2026.         | Backend podtim                     | Odrađeno  |
+| Sustav ponuda za zamjenu (ponudi/prihvati/odbij/uredi)             | 14.01.2026.         | Backend podtim                     | Odrađeno  |
+| Wishlist i obavijesti (badge + email)                              | 14.01.2026.         | Backend + Frontend                 | Odrađeno  |
+| Testiranje alfa verzije                                            | 16.01.2026.         | Cijeli tim                         | Odrađeno  |
 | Administracija i moderiranje (brisanje, skrivanje oglasa, prijave) | 20.01.2026.         | Backend podtim                     | Planirano |
 | Testiranje finalne verzije                                         | 20.01.2026.         | Cijeli tim                         | Planirano |
 | Predaja projekta za 2. ciklus                                      | **21.01.2026.**     | Cijeli tim                         | Planirano |
