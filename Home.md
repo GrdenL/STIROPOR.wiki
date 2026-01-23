@@ -29,9 +29,5 @@ https://github.com/lhacek-progi/STIROPOR.git
 ## Poveznica na stranicu 
 https://ststiroporwebpl.z36.web.core.windows.net/
 
-## Napomena
-U trenutnoj verziji aplikacije **podržana je isključivo prijava i registracija putem Google računa (Google OAuth2)**.
-
-- Forma za prijavu/registraciju preko **e-mail adrese i lozinke** je djelomično implementirana, stoga ta opcija trenutno **ne radi**.
 
 
