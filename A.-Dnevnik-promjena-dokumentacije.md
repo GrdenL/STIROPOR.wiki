@@ -6,7 +6,7 @@
 | 0.4  | Uređeno poglavlje 3 (Specifikacija zahtjeva): dodani F-16/F-17, ažurirane UC tablice, dodani i prošireni opisi svih UC-ova. Uređeno poglavlje 4 (Arhitektura): dopunjen opis arhitekture, organizacija sustava i aplikacije, dodani UML dijagrami razreda. Usklađena dokumentacija s predloškom kolegija. | Leon Grden | 14.11.2025 |
 | 0.5  | Dodana poglavlja 7. Korištene tehnologije i alati, 8. Upute te 9. Napredak projekta.                                                                                                                                                                                                                      | Leon Grden | 18.01.2026 |
 | 0.6  | Dopunjeno poglavlje 5 (dijagram razmještaja i detaljno tumačenje), dodan dijagram klasa u poglavlju 4, ažurirano poglavlje 7 (tehnologije i alati).                                                                                                                                                    | Leon Grden | 23.01.2026 |
-| 0.7  | Dopunjeno poglavlje 6 testiranje                                                                                                                                                | Luka Hacek| 23.01.2026 |
+| 0.7  | Dopunjeno poglavlje 6 Ispitivanje programskog rješenja | Luka Hacek| 23.01.2026 |
 | 0.8  | Dodani dijagram komponenti, dijagram stanja, dijagram aktivnosti i nedostajeći sekvencijski dijagrami | Daniel Hukić i Luka Čečura| 23.01.2026 |
 
 
