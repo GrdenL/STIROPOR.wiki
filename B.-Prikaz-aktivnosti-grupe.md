@@ -107,7 +107,7 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Azure deployment backenda                    | 0        | 0         | 0          | 0          | 0        | 6        | 0        |
 | Azure deployment slika                       | 0        | 0         | 0          | 0          | 0        | 0,5        | 0        |
 | Ispitivanje programskog rješenja             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
-| Dijagram razmještaja                         | 0        | 0         | 0          | 0          | 0        | 0,5      | 0        |
+| Dijagram razmještaja                         | 0        | 0         | 0          | 0          | 0        | 1      | 0        |
 | Upute za puštanje u pogon                    | 0        | 0         | 0          | 0          | 0        | 0,5      | 0        |
 | Dnevnik sastajanja                           | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
 | Zaključak i budući rad                       | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
