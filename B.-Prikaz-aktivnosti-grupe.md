@@ -145,9 +145,9 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Sustav ponuda za zamjenu (ponudi/prihvati/odbij/uredi)             | 14.01.2026.         | Backend podtim                     | Odrađeno  |
 | Wishlist i obavijesti (badge + email)                              | 14.01.2026.         | Backend + Frontend                 | Odrađeno  |
 | Testiranje alfa verzije                                            | 16.01.2026.         | Cijeli tim                         | Odrađeno  |
-| Administracija i moderiranje (brisanje, skrivanje oglasa, prijave) | 20.01.2026.         | Backend podtim                     | Planirano |
-| Testiranje finalne verzije                                         | 20.01.2026.         | Cijeli tim                         | Planirano |
-| Predaja projekta za 2. ciklus                                      | **21.01.2026.**     | Cijeli tim                         | Planirano |
+| Administracija i moderiranje (brisanje, skrivanje oglasa, prijave) | 20.01.2026.         | Backend podtim                     | Odrađeno  |
+| Testiranje finalne verzije                                         | 23.01.2026.         | Cijeli tim                         | Odrađeno  |
+
 
 
 
