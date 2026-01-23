@@ -227,6 +227,47 @@ Vrijedi ulagati vrijeme u dobru strukturu dokumentacije od početka. Kad se stru
 
 ---
 
+### 6. Upravljanje kolačićima i CORS-om između domena (frontend - backend)
 
+**Izazov:**  
+Frontend i backend su hostani na različitim domenama (Azure Storage Static Website i Azure Web App), a autentikacija se temelji na JWT-u u HTTP-only kolačiću. U praksi je bilo teško uskladiti **SameSite** i **Secure** postavke kolačića, CORS konfiguraciju i ponašanje preglednika (posebno kod OAuth2 redirecta), tako da prijava radi jednako u lokalnom i produkcijskom okruženju.
+
+**Rješenje:**  
+Uvedene su jasne razlike između lokalnog i produkcijskog profila (npr. `application-local.properties` vs. produkcijske postavke), te je CORS centraliziran u Spring konfiguraciji (`WebConfig` / Spring Security). JWT se postavlja kao HTTP-only cookie, a na frontendu su API pozivi standardizirani kroz centralizirani Axios klijent (`withCredentials`).
+
+**Zaključak:**  
+Kod aplikacija koje rade preko više domena, autentikacija kroz kolačiće nije “samo uključi cookie” – treba računati na ograničenja preglednika i dosljedno dokumentirati razliku između dev i prod postavki.
+
+---
+
+### 7. Upload slika preko Azure Blob Storagea i upravljanje SAS tokenima
+
+**Izazov:**  
+Slike se u aplikaciji ne šalju preko backenda, nego se iz preglednika direktno šalju na Blob Storage. To uvodi dodatne probleme: pravilno slaganje URL-a, CORS pravila na storageu i **SAS token** koji ima rok trajanja (kad istekne, upload prestaje raditi). Dodatno, token nije moguće javno dijeliti pa ga je trebalo sigurno prenijeti u CI/CD.
+
+**Rješenje:**  
+Uvedene su Vite varijable (`VITE_BLOB_BASE_URL`, `VITE_BLOB_SAS`) i jasno je dokumentirano da je SAS token tajna koju koriste samo administratori. U CI/CD pipelineu token se postavlja kao secret, a u uputama za puštanje u pogon dodane su napomene o isteku i simptomima kvara (upload vraća 403/AuthenticationFailed).
+
+**Zaključak:**  
+Direktan upload na Blob je brz i skalabilan, ali zahtijeva disciplinu oko tajni i rokova trajanja (SAS). Najbitnije je jasno dokumentirati “što se dogodi kad istekne” i kako obnoviti token.
+
+---
+
+### 8. Stabilizacija testova i regresije pred predaju
+
+**Izazov:**  
+Kako se aplikacija razvijala, testovi su se povremeno “lomili” zbog promjena u validacijama, security konfiguraciji ili načinu mapiranja odgovora kontrolera. Uz to, Selenium testovi su osjetljivi na promjene UI-a (tekst gumba, promjene ruta, struktura DOM-a), pa su nakon manjih promjena u frontendu zahtijevali prilagodbe.
+
+**Rješenje:**  
+Za backend je uvedena podjela na:  
+- **unit** testove (Mockito, izolirani service sloj),  
+- **repository** testove (`@DataJpaTest` nad H2 bazom),  
+- **controller** testove (provjera HTTP statusa i tijela odgovora).  
+Za Selenium testove je dogovoreno da se prije predaje provjere ključni E2E scenariji (navigacija, filtriranje, pretraga) i da se uz testove prilože screenshotovi kao dokaz izvođenja.
+
+**Zaključak:**  
+Testovi nisu “jednom napisani i gotovi” – oni se moraju održavati zajedno s kodom. Minimalna struktura (unit/repo/controller + par E2E scenarija) znatno olakša hvatanje regresija prije predaje.
+
+---
 
 
