@@ -99,20 +99,20 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Opis projekta                                | 0        | 0         | 0          | 0          | 0        | 3        | 0        |
 | Arhitektura i dizajn sustava                 | 0        | 1         | 1          | 0          | 0        | 2        | 0        |
 | Opis baze podataka                           | 0        | 0         | 0,5        | 0          | 0        | 1        | 1        |
-| Dijagram razreda                             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+| Dijagram razreda                             | 0        | 0         | 0,5        | 0          | 0        | 0        | 0        |
 | Dijagram stanja                              | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
 | Dijagram aktivnosti                          | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
 | Dijagram komponenti                          | 0        | 0         | 1          | 0          | 0        | 0        | 0        |
 | Azure deployment frontenda                   | 0        | 0         | 0          | 0          | 0        | 7        | 0        |
 | Azure deployment backenda                    | 0        | 0         | 0          | 0          | 0        | 6        | 0        |
 | Azure deployment slika                       | 0        | 0         | 0          | 0          | 0        | 0,5        | 0        |
-| Ispitivanje programskog rješenja             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+| Ispitivanje programskog rješenja             | 0        | 0         | 10         | 0          | 0        | 0        | 0        |
 | Dijagram razmještaja                         | 0        | 0         | 0          | 0          | 0        | 1      | 0        |
 | Upute za puštanje u pogon                    | 0        | 0         | 0          | 0          | 0        | 0,5      | 0        |
 | Dnevnik sastajanja                           | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
-| Zaključak i budući rad                       | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
+| Zaključak i budući rad                       | 0        | 0         | 2          | 0          | 0        | 0        | 0        |
 | Popis literature                             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
-| Izrada aplikacije                            | 7        | 4,5       | 5          | 0          | 0        | 23        | 0        |
+| Izrada aplikacije                            | 7        | 4,5       | 35         | 0          | 0        | 23        | 0        |
 | Izrada baze podataka                         | 0        | 0,5       | 0,5        | 0          | 0        | 0        | 7        |
 | Spajanje s bazom podataka                    | 0        | 0         | 2          | 0          | 0        | 2        | 0        |
 | Deploy baze podataka                         | 0        | 0         | 0          | 0          | 0        | 0,5      | 0        |
