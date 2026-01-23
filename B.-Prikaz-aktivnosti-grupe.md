@@ -112,7 +112,7 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Dnevnik sastajanja                           | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
 | Zaključak i budući rad                       | 0        | 0         | 2          | 0          | 0        | 0        | 0        |
 | Popis literature                             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
-| Izrada aplikacije                            | 7        | 4,5       | 35         | 0          | 0        | 23        | 0        |
+| Izrada aplikacije                            | 15        | 4,5       | 35         | 0          | 0        | 23        | 0        |
 | Izrada baze podataka                         | 0        | 0,5       | 0,5        | 0          | 0        | 0        | 7        |
 | Spajanje s bazom podataka                    | 0        | 0         | 2          | 0          | 0        | 2        | 0        |
 | Deploy baze podataka                         | 0        | 0         | 0          | 0          | 0        | 0,5      | 0        |
