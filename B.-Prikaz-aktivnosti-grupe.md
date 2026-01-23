@@ -266,7 +266,7 @@ Za backend je uvedena podjela na:
 Za Selenium testove je dogovoreno da se prije predaje provjere ključni E2E scenariji (navigacija, filtriranje, pretraga) i da se uz testove prilože screenshotovi kao dokaz izvođenja.
 
 **Zaključak:**  
-Testovi nisu “jednom napisani i gotovi” – oni se moraju održavati zajedno s kodom. Minimalna struktura (unit/repo/controller + par E2E scenarija) znatno olakša hvatanje regresija prije predaje.
+Testovi nisu “jednom napisani i gotovi” - oni se moraju održavati zajedno s kodom. Minimalna struktura (unit/repo/controller + par E2E scenarija) znatno olakša hvatanje regresija prije predaje.
 
 ---
 
