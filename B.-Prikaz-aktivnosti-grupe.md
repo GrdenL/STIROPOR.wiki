@@ -76,13 +76,92 @@ Cilj: kratki opis ključnih sastanaka, **donesenih odluka** i zaduženja s tjedn
 - svaki tim prezentirao što su napravili
 - backend i frontend u funkcionalnom stanju za deployment
 
-### 10. sastanak - 10. studenog 2025.
+### 9. sastanak - 10. studenog 2025.
 
 **Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
 **Teme:**
 
 - priprema za prezentiranje
 - google oauth2 pregled
+
+### 9. sastanak - 14. studenog 2025.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
+**Teme:**
+
+- predaja projekta za prvi ciklus
+
+### 10. sastanak - 14. studenog 2025.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
+**Teme:**
+
+- predaja projekta za prvi ciklus
+
+### 11. sastanak - 16. prosinca 2025.
+
+**Prisustvovali:** L. Hacek, D. Hukić
+**Teme:**
+
+- izrada kataloga i pronalazenja slika za katalog
+
+### 12. sastanak - 16. prosinca 2025.
+
+**Prisustvovali:** L. Hacek, D. Hukić
+**Teme:**
+
+- izrada kataloga i pronalazenja slika za katalog
+
+### 13. sastanak - 19. prosinca 2025.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
+**Teme:**
+
+- istaknuti su poslovi koje je potrebno napravit
+
+### 14. sastanak - 9. siječnja 2026.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
+**Teme:**
+
+- dogovor oko izrada backenda i frontenda za implementaciju karti i wishlista u aplikaciju
+
+### 15. sastanak - 11. siječnja 2026.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, L. Grden  
+**Teme:**
+
+- izrada testova
+
+### 15. sastanak - 16. siječnja 2026.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
+**Teme:**
+
+- usklađivanje potreba backenda i frontend
+- ispitivanje sustava
+
+### 16. sastanak - 20. siječnja 2026.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
+**Teme:**
+
+- priprema za prezentiranje
+- pregled funkcionalnosti aplikacije
+
+### 17. sastanak - 21. siječnja 2026.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
+**Teme:**
+
+- predstavljanje alfa verzije aplikacije
+
+### 18. sastanak - 23. siječnja 2026.
+
+**Prisustvovali:** L. Hacek, L. Čečura, L. Levanić, L. Grgečić, A. Bilić, D. Hukić, L. Grden  
+**Teme:**
+
+- izrada prezentacije za izrađeni projekt
 
 # **Tablica aktivnosti**
 
@@ -105,14 +184,14 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Dijagram komponenti                          | 0        | 0         | 1          | 0          | 0        | 0        | 0        |
 | Azure deployment frontenda                   | 0        | 0         | 0          | 0          | 0        | 7        | 0        |
 | Azure deployment backenda                    | 0        | 0         | 0          | 0          | 0        | 6        | 0        |
-| Azure deployment slika                       | 0        | 0         | 0          | 0          | 0        | 0,5        | 0        |
+| Azure deployment slika                       | 0        | 0         | 0          | 0          | 0        | 0,5      | 0        |
 | Ispitivanje programskog rješenja             | 0        | 0         | 10         | 0          | 0        | 0        | 0        |
-| Dijagram razmještaja                         | 0        | 0         | 0          | 0          | 0        | 1      | 0        |
+| Dijagram razmještaja                         | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
 | Upute za puštanje u pogon                    | 0        | 0         | 0          | 0          | 0        | 0,5      | 0        |
 | Dnevnik sastajanja                           | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
 | Zaključak i budući rad                       | 0        | 0         | 2          | 0          | 0        | 0        | 0        |
 | Popis literature                             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
-| Izrada aplikacije                            | 15        | 4,5       | 35         | 0          | 0        | 23        | 0        |
+| Izrada aplikacije                            | 15       | 4,5       | 35         | 0          | 0        | 23       | 0        |
 | Izrada baze podataka                         | 0        | 0,5       | 0,5        | 0          | 0        | 0        | 7        |
 | Spajanje s bazom podataka                    | 0        | 0         | 2          | 0          | 0        | 2        | 0        |
 | Deploy baze podataka                         | 0        | 0         | 0          | 0          | 0        | 0,5      | 0        |
@@ -121,41 +200,32 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 
 # Plan rada
 
-| Zadatak                                                            | Rok / Datum izvedbe | Zaduženi                           | Status    |
-| ------------------------------------------------------------------ | ------------------- | ---------------------------------- | --------- |
-| Odabir teme projekta                                               | 10.10.2025.         | Cijeli tim                         | Odrađeno  |
-| Odabir tehnologija (React, Spring Boot, PostgreSQL, Azure)         | 14.10.2025.         | Cijeli tim                         | Odrađeno  |
-| Definiranje funkcionalnih i nefunkcionalnih zahtjeva               | 18.10.2025.         | Cijeli tim                         | Odrađeno  |
-| Izrada dijagrama obrazaca uporabe                                  | 21.10.2025.         | D. Hukić, L. Grden, Luka Hacek     | Odrađeno  |
-| Izrada sekvencijskih dijagrama                                     | 02.11.2025.         | L. Čečura, L. Hacek                | Odrađeno  |
-| Izrada početnog ER modela baze                                     | 01.11.2025.         | D. Hukić, L. Čečura                | Odrađeno  |
-| Revizija UC i sekvencijskih dijagrama                              | 02.11.2025.         | Cijeli tim                         | Odrađeno  |
-| Dizajn početnog korisničkog sučelja                                | 01.11.2025.         | Frontend podtim                    | Odrađeno  |
-| Frontend deployment na Azure (CI/CD)                               | 07.11.2025.         | L. Grden                           | Odrađeno  |
-| Backend deployment na Azure App Service                            | 08.11.2025.         | L. Grden                           | Odrađeno  |
-| Stabilizacija i ispravci deploya (front+back)                      | 09.11.2025.         | L. Grden                           | Odrađeno  |
-| Spajanje backend sustava s PostgreSQL bazom                        | 09.11.2025.         | Backend podtim, D. Hukić, L. Grden | Odrađeno  |
-| Implementacija Google OAuth2 prijave                               | 10.11.2025.         | Backend podtim + Fullstack         | Odrađeno  |
-| Predaja projekta za 1. ciklus                                      | 14.11.2025.         | Cijeli tim                         | Odrađeno  |
-| Izrada kataloga igara                                              | 19.12.2025.         | D. Hukić                           | Odrađeno  |
-| Implementacija registracije e-mail + lozinka                       | 19.12.2025.         | Backend podtim                     | Odrađeno  |
-| Blob Storage za medije                                             | 19.12.2025.         | L. Grden                           | Odrađeno  |
-| CRUD oglasa (listinzi, slike, validacije)                          | 19.01.2025.         | Backend + Frontend podtim          | Odrađeno  |
-| Implementacija karte i pinova oglasa (geolokacija, API pozivi)     | 14.01.2026.         | Backend podtim                     | Odrađeno  |
-| Sustav ponuda za zamjenu (ponudi/prihvati/odbij/uredi)             | 14.01.2026.         | Backend podtim                     | Odrađeno  |
-| Wishlist i obavijesti (badge + email)                              | 14.01.2026.         | Backend + Frontend                 | Odrađeno  |
-| Testiranje alfa verzije                                            | 16.01.2026.         | Cijeli tim                         | Odrađeno  |
-| Administracija i moderiranje (brisanje, skrivanje oglasa, prijave) | 20.01.2026.         | Backend podtim                     | Odrađeno  |
-| Testiranje finalne verzije                                         | 23.01.2026.         | Cijeli tim                         | Odrađeno  |
-
-
-
-
-
-
-
-
-
+| Zadatak                                                            | Rok / Datum izvedbe | Zaduženi                           | Status   |
+| ------------------------------------------------------------------ | ------------------- | ---------------------------------- | -------- |
+| Odabir teme projekta                                               | 10.10.2025.         | Cijeli tim                         | Odrađeno |
+| Odabir tehnologija (React, Spring Boot, PostgreSQL, Azure)         | 14.10.2025.         | Cijeli tim                         | Odrađeno |
+| Definiranje funkcionalnih i nefunkcionalnih zahtjeva               | 18.10.2025.         | Cijeli tim                         | Odrađeno |
+| Izrada dijagrama obrazaca uporabe                                  | 21.10.2025.         | D. Hukić, L. Grden, Luka Hacek     | Odrađeno |
+| Izrada sekvencijskih dijagrama                                     | 02.11.2025.         | L. Čečura, L. Hacek                | Odrađeno |
+| Izrada početnog ER modela baze                                     | 01.11.2025.         | D. Hukić, L. Čečura                | Odrađeno |
+| Revizija UC i sekvencijskih dijagrama                              | 02.11.2025.         | Cijeli tim                         | Odrađeno |
+| Dizajn početnog korisničkog sučelja                                | 01.11.2025.         | Frontend podtim                    | Odrađeno |
+| Frontend deployment na Azure (CI/CD)                               | 07.11.2025.         | L. Grden                           | Odrađeno |
+| Backend deployment na Azure App Service                            | 08.11.2025.         | L. Grden                           | Odrađeno |
+| Stabilizacija i ispravci deploya (front+back)                      | 09.11.2025.         | L. Grden                           | Odrađeno |
+| Spajanje backend sustava s PostgreSQL bazom                        | 09.11.2025.         | Backend podtim, D. Hukić, L. Grden | Odrađeno |
+| Implementacija Google OAuth2 prijave                               | 10.11.2025.         | Backend podtim + Fullstack         | Odrađeno |
+| Predaja projekta za 1. ciklus                                      | 14.11.2025.         | Cijeli tim                         | Odrađeno |
+| Izrada kataloga igara                                              | 19.12.2025.         | D. Hukić                           | Odrađeno |
+| Implementacija registracije e-mail + lozinka                       | 19.12.2025.         | Backend podtim                     | Odrađeno |
+| Blob Storage za medije                                             | 19.12.2025.         | L. Grden                           | Odrađeno |
+| CRUD oglasa (listinzi, slike, validacije)                          | 19.01.2025.         | Backend + Frontend podtim          | Odrađeno |
+| Implementacija karte i pinova oglasa (geolokacija, API pozivi)     | 14.01.2026.         | Backend podtim                     | Odrađeno |
+| Sustav ponuda za zamjenu (ponudi/prihvati/odbij/uredi)             | 14.01.2026.         | Backend podtim                     | Odrađeno |
+| Wishlist i obavijesti (badge + email)                              | 14.01.2026.         | Backend + Frontend                 | Odrađeno |
+| Testiranje alfa verzije                                            | 16.01.2026.         | Cijeli tim                         | Odrađeno |
+| Administracija i moderiranje (brisanje, skrivanje oglasa, prijave) | 20.01.2026.         | Backend podtim                     | Odrađeno |
+| Testiranje finalne verzije                                         | 23.01.2026.         | Cijeli tim                         | Odrađeno |
 
 # Ključni izazovi i rješenja
 
@@ -173,7 +243,7 @@ Dogovorena je arhitektura klijent-poslužitelj s višeslojnim backendom (control
 
 **Izazov:**  
 Prvi pokušaji deploya frontenda i backenda na Azure (App Service + Static Web/Storage) često su padali: problemi s buildom, krivim `VITE_API_URL`, razni secreti i parametri, CORS postavkama, publish profileom koji se ne može dohvatiti i ima "redacted" polja, SSL-om i razdvojenim domenama za frontend i backend.
-Samo su neke regije dostupne za subskripciju dobivenu od Github Student Developer Packa, pa se ne mogu koristiti bilo koji resursi na Azureu nego oni koji podržavaju te regije. 
+Samo su neke regije dostupne za subskripciju dobivenu od Github Student Developer Packa, pa se ne mogu koristiti bilo koji resursi na Azureu nego oni koji podržavaju te regije.
 
 **Rješenje:**  
 Postupno je složen CI/CD (GitHub Actions) za frontend i backend, uvedene su zasebne konfiguracije za lokalno i produkcijsko okruženje, te centralizirana CORS i sigurnosna konfiguracija u Spring Security/WebConfigu. Uvedeno je logiranje i provjera varijabli okruženja prije svakog deploya te je cijeli deployment bio proveden kroz CLI, a ne kroz grafičko sučelje što je olakšalo proces.
@@ -201,7 +271,6 @@ Bolje je imati **jedan potpuno dovršen i testiran** način prijave, nego dva po
 **Izazov:**  
 ER dijagram je relativno brzo nacrtan, ali ga je trebalo uskladiti s realnim entitetima u Spring Data JPA (nastali su problemi s unique usernameom kada se profil radio s mailovima koji imaju isto "ime"). Dodatni izazov je bio deploy baze na Render i spajanje iz Azure backenda.
 
-
 **Zaključak:**  
 Bazu nije dovoljno “samo” nacrtati - treba je paralelno usklađivati s kodom. Dobra praksa je držati ER dijagram i JPA modele uvijek u istom stanju.
 
@@ -215,12 +284,13 @@ Službeni predložak kolegija (SRS, arhitektura, use-case opisi) je opsežan i b
 Nastali su problemi zato što je kasnije trebalo dodavati nove UC-ove i funkcijske zahtjeve pa je trebalo mijenjati dokumentaciju i dijagrame zato što nije bilo jasno iskomunicirano prvi put.
 
 **Rješenje:**  
-Dokumentacija je podijeljena:  
-- 2. poglavlje - FR/NFR i aktori,  
-- 3. poglavlje - UC tablica + tekstualni UC + sekvencijski dijagrami,  
-- 4. poglavlje - arhitektura, organizacija sustava i aplikacije,  
+Dokumentacija je podijeljena:
+
+- 2. poglavlje - FR/NFR i aktori,
+- 3. poglavlje - UC tablica + tekstualni UC + sekvencijski dijagrami,
+- 4. poglavlje - arhitektura, organizacija sustava i aplikacije,
 - dodatno - dnevnik sastanaka, plan rada, aktivnosti članova.  
-Sve promjene su praćene kroz revizije (0.1–0.4) na wiki repozitoriju.
+  Sve promjene su praćene kroz revizije (0.1–0.4) na wiki repozitoriju.
 
 **Zaključak:**  
 Vrijedi ulagati vrijeme u dobru strukturu dokumentacije od početka. Kad se struktura jednom “složi”, kasnije je puno lakše nadograđivati nova poglavlja i usklađivati ih s kodom te se nije potrebno vraćati i raditi isti posao više puta.
@@ -259,15 +329,14 @@ Direktan upload na Blob je brz i skalabilan, ali zahtijeva disciplinu oko tajni 
 Kako se aplikacija razvijala, testovi su se povremeno “lomili” zbog promjena u validacijama, security konfiguraciji ili načinu mapiranja odgovora kontrolera. Uz to, Selenium testovi su osjetljivi na promjene UI-a (tekst gumba, promjene ruta, struktura DOM-a), pa su nakon manjih promjena u frontendu zahtijevali prilagodbe.
 
 **Rješenje:**  
-Za backend je uvedena podjela na:  
-- **unit** testove (Mockito, izolirani service sloj),  
-- **repository** testove (`@DataJpaTest` nad H2 bazom),  
+Za backend je uvedena podjela na:
+
+- **unit** testove (Mockito, izolirani service sloj),
+- **repository** testove (`@DataJpaTest` nad H2 bazom),
 - **controller** testove (provjera HTTP statusa i tijela odgovora).  
-Za Selenium testove je dogovoreno da se prije predaje provjere ključni E2E scenariji (navigacija, filtriranje, pretraga) i da se uz testove prilože screenshotovi kao dokaz izvođenja.
+  Za Selenium testove je dogovoreno da se prije predaje provjere ključni E2E scenariji (navigacija, filtriranje, pretraga) i da se uz testove prilože screenshotovi kao dokaz izvođenja.
 
 **Zaključak:**  
 Testovi nisu “jednom napisani i gotovi” - oni se moraju održavati zajedno s kodom. Minimalna struktura (unit/repo/controller + par E2E scenarija) znatno olakša hvatanje regresija prije predaje.
 
 ---
-
-
