@@ -176,7 +176,7 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Sekvencijski dijagrami                       | 0        | 2         | 0          | 0          | 0        | 1        | 0        |
 | Opis ostalih zahtjeva                        | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
 | Opis projekta                                | 0        | 0         | 0          | 0          | 0        | 3        | 0        |
-| Arhitektura i dizajn sustava                 | 0        | 1         | 1          | 0          | 0        | 2        | 0        |
+| Arhitektura i dizajn sustava                 | 0        | 1         | 1          | 2          | 0        | 2        | 0        |
 | Opis baze podataka                           | 0        | 0         | 0,5        | 0          | 0        | 1        | 1        |
 | Dijagram razreda                             | 0        | 0         | 0,5        | 0          | 0        | 0        | 0        |
 | Dijagram stanja                              | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
@@ -191,9 +191,9 @@ Tablica aktivnosti prikazuje koliko je svaki član tima pridonio kojoj aktivnost
 | Dnevnik sastajanja                           | 0        | 0         | 0          | 0          | 0        | 1        | 0        |
 | Zaključak i budući rad                       | 0        | 0         | 2          | 0          | 0        | 0        | 0        |
 | Popis literature                             | 0        | 0         | 0          | 0          | 0        | 0        | 0        |
-| Izrada aplikacije                            | 15       | 4,5       | 35         | 0          | 0        | 23       | 0        |
+| Izrada aplikacije                            | 15       | 4,5       | 35         | 20         | 0        | 23       | 0        |
 | Izrada baze podataka                         | 0        | 0,5       | 0,5        | 0          | 0        | 0        | 7        |
-| Spajanje s bazom podataka                    | 0        | 0         | 2          | 0          | 0        | 2        | 0        |
+| Spajanje s bazom podataka                    | 0        | 0         | 2          | 1          | 0        | 2        | 0        |
 | Deploy baze podataka                         | 0        | 0         | 0          | 0          | 0        | 0,5      | 0        |
 | Dokumentiranje plana projekta i uključenosti | 0        | 0         | 0          | 0          | 0        | 1,5      | 0        |
 | Dokumentacija specifikacije obrazaca uporabe | 0        | 0         | 0          | 0          | 0        | 2        | 0        |
